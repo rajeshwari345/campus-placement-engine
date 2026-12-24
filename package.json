@@ -1,0 +1,23 @@
+{
+  "name": "placement-cloud-system",
+  "version": "2.0.0",
+  "description": "Cloud-Based College Placement Management and Eligibility Filtering System powered by Supabase & Clerk",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "cloud-computing",
+    "placement-management",
+    "supabase",
+    "postgresql",
+    "clerk",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT"
+}
